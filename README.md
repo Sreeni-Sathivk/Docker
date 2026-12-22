@@ -20,61 +20,85 @@ Days 1–5
 
 **Module 1: Docker Fundamentals**
 
-1. Introduction to Docker and Containers
-2. Docker Architecture – Client, Daemon, Registry
-3. Docker Installation on Ubuntu 24.04
-4. Docker Images and Containers
-5. Essential Docker Commands
+1.  Introduction to Docker and Containers
+
+2.  Docker Architecture – Client, Daemon, Registry
+
+3.  Docker Installation on Ubuntu 24.04
+
+4.  Docker Images and Containers
+
+5.  Essential Docker Commands
 
 Days 6–10
 
 **Module 2: Docker Images**
 
-6. Docker Image Layers
-7. Dockerfile Fundamentals
-8. Dockerfile Instructions – FROM, RUN, COPY, ADD
-9. CMD, ENTRYPOINT, WORKDIR, ENV, EXPOSE
-10. Build and Manage Custom Docker Images
+6.  Docker Image Layers
+
+7.  Dockerfile Fundamentals
+
+8.  Dockerfile Instructions – FROM, RUN, COPY, ADD
+
+9.  CMD, ENTRYPOINT, WORKDIR, ENV, EXPOSE
+
+10.  Build and Manage Custom Docker Images
 
 Days 11–15
 
 **Module 3: Docker Storage and Networking**
 
-11. Docker Volumes
-12. Bind Mounts and tmpfs
-13. Docker Networking Fundamentals
-14. Bridge, Host and None Networks
-15. Container-to-Container Communication
+11.  Docker Volumes
+
+12.  Bind Mounts and tmpfs
+
+13.  Docker Networking Fundamentals
+
+14.  Bridge, Host and None Networks
+
+15.  Container-to-Container Communication
 
 Days 16–20
 
 **Module 4: Docker Advanced Concepts**
 
-16. Docker Hub and Image Registry
-17. Push and Pull Docker Images
-18. Docker Compose Fundamentals
-19. Multi-Container Applications
-20. Docker Environment Variables and Secrets
+16.  Docker Hub and Image Registry
+
+17.  Push and Pull Docker Images
+
+18.  Docker Compose Fundamentals
+
+19.  Multi-Container Applications
+
+20.  Docker Environment Variables and Secrets
 
 Days 21–25
 
 **Module 5: Docker Administration and Security**
 
-21. Docker Resource Management
-22. Docker Logs and Troubleshooting
-23. Docker Security Best Practices
-24. Multi-Stage Docker Builds
-25. Docker Container Monitoring and Optimization
+21.  Docker Resource Management
+
+22.  Docker Logs and Troubleshooting
+
+23.  Docker Security Best Practices
+
+24.  Multi-Stage Docker Builds
+
+25.  Docker Container Monitoring and Optimization
 
 Days 26–30
 
 **Module 6: Real-Time DevOps Projects**
 
-26. Dockerize Java Applications using Maven
-27. Deploy Java WAR on Tomcat using Docker
-28. Jenkins + Docker CI/CD Pipeline
-29. Docker Compose + MySQL + Java Application
-30. End-to-End Docker DevOps Project and Interview Preparation
+26.  Dockerize Java Applications using Maven
+
+27.  Deploy Java WAR on Tomcat using Docker
+
+28.  Jenkins + Docker CI/CD Pipeline
+
+29.  Docker Compose + MySQL + Java Application
+
+30.  End-to-End Docker DevOps Project and Interview Preparation
 
 ## **Practical projects**
 
@@ -106,19 +130,27 @@ Run Java application and MySQL database using Docker Compose.
 
 Each lesson will include:
 
-1. Detailed theoretical explanation.
-2. Docker architecture diagrams.
-3. Ubuntu 24.04 installation and practical commands.
-4. Command-by-command explanations.
-5. Real-time DevOps scenarios.
-6. Hands-on practical exercises with solutions.
-7. Common production issues and troubleshooting.
-8. 20 Docker interview questions with answers.
-9. Day-wise `.md` notes for GitHub.
+1.  Detailed theoretical explanation.
+
+2.  Docker architecture diagrams.
+
+3.  Ubuntu 24.04 installation and practical commands.
+
+4.  Command-by-command explanations.
+
+5.  Real-time DevOps scenarios.
+
+6.  Hands-on practical exercises with solutions.
+
+7.  Common production issues and troubleshooting.
+
+8.  20 Docker interview questions with answers.
+
+9.  Day-wise `.md` notes for GitHub.
 
 ## **Let's configure your Docker course**
 
-**1. Your Docker knowledge level**
+**1\. Your Docker knowledge level**
 
 Beginner
 
@@ -126,7 +158,7 @@ Intermediate
 
 Advanced
 
-**2. Docker installation status**
+**2\. Docker installation status**
 
 Not installed
 
@@ -134,7 +166,7 @@ Already installed on Ubuntu 24.04
 
 Need installation and configuration guidance
 
-**3. Teaching format**
+**3\. Teaching format**
 
 Detailed – Theory + Practical + Projects
 
@@ -142,6 +174,6 @@ Interview focused
 
 Advanced practical – Production scenarios
 
-Start Docker Course – Day 1&#x20;
+Start Docker Course – Day 1
 
 My recommendation is to complete Docker before moving deeper into Kubernetes, because Docker images, containers, networking and volumes provide an important foundation for container-based DevOps workflows.
